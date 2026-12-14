@@ -16,6 +16,6 @@ kernelspec:
 
 ## Measurement models for Dichotomous scores 
 
-In today's session we will first learn how to work with `rpy2`, then perform the first necessary step in IRT‑based analysis—assessing the dimensionality of a given questionnaire. We then focus on dichotomously scored items and their analysis using Rasch, 2‑PL and (briefly) 3‑PL models.
+In today's session we will first learn how to work with the `mirt` package, then perform the first necessary step in IRT‑based analysis—assessing the dimensionality of a given questionnaire. We then focus on dichotomously scored items and their analysis using Rasch, 2‑PL and (briefly) 3‑PL models.
 
 

@@ -23,7 +23,7 @@ parts:
     chapters:
       - file: book/TT/6_Dichotomous_IRT/0_Introduction
         sections:
-          - file: book/TT/6_Dichotomous_IRT/1_rpy2
+          - file: book/TT/6_Dichotomous_IRT/1_mirt
           - file: book/TT/6_Dichotomous_IRT/2_dicho
           - file: book/TT/6_Dichotomous_IRT/3_irt
           - file: book/TT/6_Dichotomous_IRT/4_Exercises

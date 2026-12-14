@@ -18,7 +18,7 @@ The book includes notebooks and slides on:
 
 - Setting up your Python environment and working with Jupyter notebooks
 - Data curation, manipulation and visualization with `pandas`, `numpy` and `matplotlib`
-- Measurement models for **dichotomous items** (Rasch, 2‑PL, 3‑PL) using `rpy2`
+- Measurement models for **dichotomous items** (Rasch, 2‑PL, 3‑PL) using the Python package `mirt`
 - Models for **polytomous items**: Rating Scale Model, Partial Credit Model, Generalized PCM and Graded Response Model
 - Concepts of **quantitative IRT**, **differential item functioning**, and **multilevel** / multidimensional modeling
 - Templates for test theory reports and further resources

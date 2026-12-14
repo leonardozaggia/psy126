@@ -7,6 +7,7 @@ nilearn
 scipy
 statsmodels
 semopy
+mirt>=1.2.0
 scikit-learn
 jupyterquiz
 jupytercards
