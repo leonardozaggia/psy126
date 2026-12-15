@@ -22,7 +22,7 @@
     ]
   },
   {
-    "question": "Examine the ICC plots for both models. How does the inclusion of discrimination parameters in the GPCM change the interpretation of item difficulty and discrimination?",
+    "question": "Examine the CCC plots for both models. How does the inclusion of discrimination parameters in the GPCM change the interpretation of item difficulty and discrimination?",
     "type": "multiple_choice",
     "answers": [
       {

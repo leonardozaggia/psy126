@@ -22,23 +22,23 @@
     ]
   },
   {
-    "question": "How do ICCs in the GRM differ from those in the GPCM in terms of probability structure?",
+    "question": "How do CCCs in the GRM differ from those in the GPCM in terms of probability structure?",
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "GRM ICCs are cumulative; GPCM ICCs show exact category probabilities.",
+        "answer": "GRM CCCs are cumulative; GPCM CCCs show exact category probabilities.",
         "correct": false
       },
       {
-        "answer": "GRM ICCs show the probability of each category; GPCM ICCs show cumulative probabilities.",
+        "answer": "GRM CCCs show the probability of each category; GPCM CCCs show cumulative probabilities.",
         "correct": false
       },
       {
-        "answer": "GRM ICCs and GPCM ICCs both show the probability of selecting a specific category, but the GRM derives them from cumulative thresholds.",
+        "answer": "GRM CCCs and GPCM CCCs both show the probability of selecting a specific category, but the GRM derives them from cumulative thresholds.",
         "correct": true
       },
       {
-        "answer": "Both models use identical ICC structures but with different estimation techniques.",
+        "answer": "Both models use identical CCC structures but with different estimation techniques.",
         "correct": false
       }
     ]
